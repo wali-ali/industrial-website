@@ -1,0 +1,54 @@
+.cta-section{
+    width:100%;
+
+    padding:120px 20px;
+
+    background-image:url("https://images.unsplash.com/photo-1504307651254-35680f356dfd");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    position:relative;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+.cta-content{
+    position:relative;
+    z-index:2;
+
+    max-width:900px;
+}
+
+.cta-content h2{
+    color:white;
+
+    font-size:50px;
+    line-height:1.4;
+
+    margin-bottom:35px;
+}
+
+.cta-content span{
+    color:#ffe600;
+}
+
+.cta-btn{
+    display:inline-block;
+
+    padding:16px 40px;
+
+    background:#ffe600;
+    color:black;
+
+    text-decoration:none;
+
+    border-radius:6px;
+
+    font-weight:bold;
+}

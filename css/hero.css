@@ -1,0 +1,101 @@
+.hero{
+    width:100%;
+    height:100vh;
+
+    position:relative;
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    animation:slider 15s infinite;
+}
+
+@keyframes slider{
+
+    0%{
+        background-image:url("https://images.ctfassets.net/hrltx12pl8hq/5khjAho9t5BQowlrTMCVRB/a79698625e75ab52717202562918dfd2/01-workers_1721715541.jpg");
+    }
+
+    33%{
+        background-image:url("https://img.freepik.com/free-photo/male-worker-factory_1303-14083.jpg");
+    }
+
+    66%{
+        background-image:url("https://img.freepik.com/free-photo/factory-workers-work-wear-yellow-helmets-walking-through-industrial-production-hall-sharing-ideas-about-organization_342744-232.jpg");
+    }
+
+    100%{
+        background-image:url("https://media.istockphoto.com/id/1134195249/photo/manufacturing-factory.jpg");
+    }
+}
+
+.overlay{
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.4);
+
+    top:0;
+    left:0;
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+
+    color:white;
+    text-align:center;
+}
+
+.hero-content h1{
+    font-size:60px;
+    line-height:1.2;
+
+    margin-bottom:25px;
+
+    color:#ffe600;
+}
+
+.btns{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+}
+
+.btn{
+    padding:14px 30px;
+
+    text-decoration:none;
+
+    border-radius:5px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.btn-primary{
+    background:#ffe600;
+    color:black;
+}
+
+.btn-primary:hover{
+    background:#ffc400;
+}
+
+.btn-secondary{
+    border:2px solid white;
+    color:white;
+}
+
+.btn-secondary:hover{
+    background:white;
+    color:black;
+}

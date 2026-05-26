@@ -1,0 +1,269 @@
+/* ========================= */
+/* RESPONSIVE DESIGN */
+/* ========================= */
+
+@media (max-width: 992px) {
+
+    /* NAVBAR */
+
+    nav {
+        padding: 20px 40px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+
+    /* HERO */
+
+    .hero-content h1 {
+        font-size: 55px;
+    }
+
+
+    /* ABOUT */
+
+    .about-section .container {
+        flex-direction: column;
+    }
+
+    .left-content,
+    .right-content {
+        width: 100%;
+    }
+
+    .right-content {
+        margin-top: 40px;
+    }
+
+
+    /* SERVICES */
+
+    .services-top {
+        grid-template-columns: 1fr;
+    }
+
+    .bottom-services {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* PROJECTS */
+
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* CONTACT */
+
+    .contact-wrapper {
+        flex-direction: column;
+    }
+
+    .contact-left,
+    .contact-form-card {
+        width: 100%;
+    }
+
+}
+
+
+
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        height: 90vh;
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+        line-height: 55px;
+    }
+
+    .btns {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .btn {
+        width: 200px;
+        text-align: center;
+    }
+
+
+    /* ABOUT */
+
+    .about-section {
+        padding: 80px 20px;
+    }
+
+    .left-content h2 {
+        font-size: 36px;
+    }
+
+    .right-content {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* CTA */
+
+    .cta-content h2 {
+        font-size: 34px;
+        line-height: 50px;
+    }
+
+
+    /* SERVICES */
+
+    .services-section {
+        padding: 80px 20px;
+    }
+
+    .services-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .service-card img {
+        height: 250px;
+    }
+
+
+    /* PROJECTS */
+
+    .recent-projects {
+        padding: 80px 20px;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card img {
+        height: 250px;
+    }
+
+
+    /* CONTACT */
+
+    .contact-section {
+        padding: 80px 20px;
+    }
+
+    .contact-wrapper {
+        padding: 30px;
+    }
+
+    .contact-left h2 {
+        font-size: 36px;
+        line-height: 50px;
+    }
+
+    .contact-form-card {
+        padding: 30px 20px;
+    }
+
+
+    /* FOOTER */
+
+    footer {
+        text-align: center;
+        padding: 25px 15px;
+    }
+
+}
+
+
+
+
+/* ========================= */
+/* SMALL MOBILE */
+/* ========================= */
+
+@media (max-width: 480px) {
+
+    /* HERO */
+
+    .hero-content h1 {
+        font-size: 32px;
+        line-height: 45px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+
+    /* ABOUT */
+
+    .left-content h2 {
+        font-size: 30px;
+    }
+
+
+    /* CTA */
+
+    .cta-content h2 {
+        font-size: 28px;
+        line-height: 42px;
+    }
+
+
+    /* SERVICES */
+
+    .title-box h2,
+    .projects-heading h2 {
+        font-size: 30px;
+    }
+
+
+    /* CONTACT */
+
+    .contact-left h2 {
+        font-size: 30px;
+        line-height: 42px;
+    }
+
+    .info-box {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
